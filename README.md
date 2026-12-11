@@ -1,7 +1,7 @@
 
 <div align="center">
   <img
-    src="assests/Stormy Sky Lightning Animation Grid.gif"
+    src="Dandelions-slowed-SnapYT.App.mp4"
     width="100%"
     alt="Dark cinematic thunderstorm with lightning"
   />
