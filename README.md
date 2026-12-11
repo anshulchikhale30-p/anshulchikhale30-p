@@ -1,6 +1,3 @@
 <p align="center">
-  <video src="Dandelions-slowed-SnapYT.App.mp4"
-         controls
-         width="360">
-  </video>
+  <img src="dandelions-readme.gif" width="360" alt="Demo">
 </p>
