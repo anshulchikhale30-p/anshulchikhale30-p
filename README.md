@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="dandelions-readme.gif" width="360" alt="Demo">
+  <img src="assests/Stormy Sky Lightning Animation Grid.gif" alt="Demo">
 </p>
