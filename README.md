@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assests/Stormy Sky Lightning Animation Grid.gif"
+  <img src="assests/Neon Samurai Power-Up Sequence.gif"
        alt="Demo"
        width="800"
        height="450">
