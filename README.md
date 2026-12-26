@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assests/Neon Samurai Power-Up Sequence.gif"
+  <img src="assests/Stormbound Samurai Power-Up Animation.gif"
        alt="Demo"
        width="450"
        height="550">
