@@ -1,6 +1,6 @@
 <p align="center">
   <img src="assests/Stormbound Samurai Power-Up Animation.gif"
        alt="Demo"
-       width="450"
-       height="550">
+       width="700"
+       height="700">
 </p>
